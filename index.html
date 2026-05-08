@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一个 Claude Code 项目</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Hello, Claude Code!</h1>
+      <p class="subtitle">这是我用 Claude Code 创建的第一个网页项目</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>关于这个项目</h2>
+        <p>这个项目展示了如何使用 Claude Code 来编写、修改和管理一个简单的前端项目。</p>
+        <p>你可以让 Claude 帮你添加新功能、修改样式、修复 bug，甚至重构代码。</p>
+      </section>
+
+      <section class="card">
+        <h2>功能演示</h2>
+        <button id="clickMe">点我试试</button>
+        <p id="counterDisplay">你还没有点击过按钮</p>
+      </section>
+
+      <section class="card">
+        <h2>待办事项</h2>
+        <div class="todo-input">
+          <input type="text" id="todoInput" placeholder="输入一个待办事项...">
+          <button id="addTodo">添加</button>
+        </div>
+        <ul id="todoList"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>由 <strong>Claude Code</strong> 辅助创建 &mdash; <span id="currentYear"></span></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
